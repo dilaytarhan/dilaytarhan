@@ -1,34 +1,80 @@
-<div align="center">
+^<div align="center">
 
-# Dilay Tarhan
+<h1>Dilay Tarhan</h1>
 
-### Software Engineering | Full-Stack Development | Applied AI
+<h3>Software Engineering · Full-Stack Development · Applied AI</h3>
 
-**Software Engineering B.Sc. student | Berlin, Germany**
+**Berlin, Germany · B.Sc. Software Engineering**
 
-Interested in building practical software solutions, translating technical concepts into clear outcomes, and contributing to collaborative projects through development, documentation, testing, and communication.
+Building practical software solutions with an interest in intuitive interfaces, collaborative development, and communicating technical ideas clearly.
 
 </div>
 
 ---
 
-### A little about me
+### About me
 
-I'm a Software Engineering student with university project experience in **full-stack applications, AI-assisted tools, cloud infrastructure, software testing, and UI/UX**. I enjoy working across disciplines: understanding a technical problem, helping turn it into a usable product, and explaining the result clearly.
+I'm a Software Engineering student with project experience in full-stack applications, AI-assisted tools, cloud infrastructure, software testing, and UI/UX.
 
-Many of my projects were **collaborative university projects**. Below I distinguish the **team's overall work** from **my documented contributions** rather than presenting shared code as work I completed alone.
+I enjoy combining technical problem-solving with clear communication, thoughtful design, and effective teamwork.
 
 ### Featured projects
 
-| Project | What the project does | My involvement |
-|:--|:--|:--|
-| **[PharaohMind — RAG Assistant](https://github.com/eylulozekinci/pharaohmind-rag)** | A document-grounded Q&A assistant about Ancient Egyptian history, built by a student team using **Python, Streamlit, LangChain, ChromaDB, Ollama, and a pretrained Llama 3.2 model**. | **Collaborative university project** over approximately 1–2 months. Contributed as a team member, coordinating progress through **Microsoft Teams** and shared **GitHub** updates. |
-| **[ADE Website — Full-Stack Web App](https://github.com/dilaytarhan/ade-website)** | A storefront-style application with **Vue 3, TypeScript, Node.js/Express, PostgreSQL, REST APIs, and Docker Compose**. | **Team development project** involving frontend–backend integration, database-backed workflows, and shared version control. |
-| **[Studor — Study-Risk Predictor](https://github.com/azraozdas/AI_SE04_StudyRiskPredictor)** | A student support app using **Python, Streamlit, scikit-learn, and Supabase**, with a team-trained Random Forest model. | **Testing and documentation**: problem analysis, workflow/Gantt documentation, progress and test reports, Teams updates, submission readiness, and integration-testing support. **I did not train the ML model.** |
-| **[Clarivo — Finance Mobile Interface](https://github.com/azraozdas/clarivo)** | A Flutter/Dart finance-themed application with mobile screens, charts, portfolio views, and market-data features. | Contributed to **UI/UX, Figma prototyping, user flows, and Flutter interface exploration** as part of university project work. |
-| **[Pomodoro Task Tracker](https://github.com/dilaytarhan/pomodoro-task-tracker)** | A productivity interface for focus sessions and task tracking. | A project hosted on **my own GitHub**. **[Try the live demo](https://dilaytarhan.github.io/pomodoro-task-tracker/)**. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> **Also explored:** Cloud web-application infrastructure as part of AWS Academy coursework, using **AWS EC2, RDS, Terraform, and Kubernetes**; IT security and threat modelling with **Python, Scapy, Wireshark, and RSA-PSS/SHA-256**. These are academic projects; public repositories are not linked here unless verified.
+<h3><a href="https://github.com/eylulozekinci/pharaohmind-rag">PharaohMind</a></h3>
+
+<b>RAG · Python · Streamlit</b>
+
+Document-grounded AI assistant developed as a collaborative university project.
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/dilaytarhan/ade-website">ADE Website</a></h3>
+
+<b>Vue · TypeScript · PostgreSQL</b>
+
+Full-stack team project featuring a web interface, backend APIs, and database integration.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/azraozdas/AI_SE04_StudyRiskPredictor">Studor</a></h3>
+
+<b>Testing · Documentation · Applied AI</b>
+
+Study-risk prediction project. My contributions focused on testing, documentation, planning, and team coordination.
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/dilaytarhan/pomodoro-task-tracker">Pomodoro Task Tracker</a></h3>
+
+<b>Web Development · Productivity</b>
+
+A focus-session and task-tracking interface.
+
+<a href="https://dilaytarhan.github.io/pomodoro-task-tracker/">Live demo</a>
+
+</td>
+</tr>
+</table>
+
+### Additional projects
+
+- **[Scientific Calculator](https://github.com/dilaytarhan/Scientific_Calculator)** — Calculator application.
+- **[OSI Model Visualization](https://github.com/dilaytarhan/OSI-model-visualization)** — Networking concepts and visualization.
+- **[Liquid Shipping Cost Calculator](https://github.com/dilaytarhan/liquid-shipping-cost-calculator-java)** — Java-based calculation project.
+- **[Smart TV Interface](https://github.com/dilaytarhan/smart-tv-interface)** — Interface design project.
+
+### Other collaborative work
+
+- **[Clarivo](https://github.com/azraozdas/clarivo)** — Flutter/Dart finance application; UI/UX, Figma prototyping, and interface exploration.
 
 ### 🛠️ Technologies I've worked with
 
@@ -50,9 +96,6 @@ Many of my projects were **collaborative university projects**. Below I distingu
 - **Presentation:** explaining project goals, design decisions, and results for university evaluations and interdisciplinary challenges.
 - **Business + technology:** contributed to strategy, producer visibility, and positioning in the **Honest & Rare Innovation Challenge**.
 
-###  Languages
-
-**English:** C2 · **German:** B2 · **Turkish:** C2
 
 ---
 
