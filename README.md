@@ -1,16 +1,12 @@
 <div align="center">
 
-# Hi, I'm Dilay 👋
+# Dilay Tarhan
 
-### Software Engineering Student · Applied AI · Full-Stack Development
+### Software Engineering | Full-Stack Development | Applied AI
 
-**I enjoy connecting technical ideas with clear communication, thoughtful interfaces, and practical results.**
+**Software Engineering B.Sc. student | Berlin, Germany**
 
-Based in Berlin, Germany · B.Sc. Software Engineering at the University of Europe for Applied Sciences
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilay-tarhan-a2a906257/)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dilay.tarhan@ue-germany.de)
-[![Portfolio](https://img.shields.io/badge/GitHub-Explore_projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dilaytarhan?tab=repositories)
+Interested in building practical software solutions, translating technical concepts into clear outcomes, and contributing to collaborative projects through development, documentation, testing, and communication.
 
 </div>
 
@@ -22,7 +18,7 @@ I'm a Software Engineering student with university project experience in **full-
 
 Many of my projects were **collaborative university projects**. Below I distinguish the **team's overall work** from **my documented contributions** rather than presenting shared code as work I completed alone.
 
-### ✨ Featured projects
+### Featured projects
 
 | Project | What the project does | My involvement |
 |:--|:--|:--|
@@ -46,7 +42,7 @@ Many of my projects were **collaborative university projects**. Below I distingu
 
 **Applied AI:** LangChain · ChromaDB · Hugging Face embeddings · Ollama · pretrained Llama 3.2 · scikit-learn
 
-### 🤝 How I work with teams
+###  How I work with teams
 
 - **Communication:** regular progress updates and discussions through **Microsoft Teams**.
 - **Collaboration:** shared GitHub repositories, version control, and coordinating work across project contributors.
@@ -54,7 +50,7 @@ Many of my projects were **collaborative university projects**. Below I distingu
 - **Presentation:** explaining project goals, design decisions, and results for university evaluations and interdisciplinary challenges.
 - **Business + technology:** contributed to strategy, producer visibility, and positioning in the **Honest & Rare Innovation Challenge**.
 
-### 🌍 Languages
+###  Languages
 
 **English:** C2 · **German:** B2 · **Turkish:** C2
 
