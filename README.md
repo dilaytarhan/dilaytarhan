@@ -4,9 +4,11 @@
 
 <h3>Software Engineering · Full-Stack Development · Applied AI</h3>
 
-**B.Sc. Software Engineering student · Berlin, Germany**
+**B.Sc. Software Engineering Student · Berlin, Germany**
 
-Exploring full-stack development, applied AI, and intuitive digital experiences through practical software projects.
+**Open to internship opportunities** in full-stack and frontend development, applied AI, software testing, and other software-focused roles.
+
+Building practical applications through university and personal projects, with an interest in intuitive interfaces, reliable software, and learning from experienced engineering teams.
 
 [LinkedIn](https://www.linkedin.com/in/dilay-tarhan-a2a906257/) · [Email](mailto:dilay.tarhan@ue-germany.de) · [Repositories](https://github.com/dilaytarhan?tab=repositories)
 
@@ -106,7 +108,7 @@ A productivity interface for focus sessions and task tracking.
 
 <div align="center">
 
-**Interested in building useful software and learning through projects.**
+**Open to internships · Interested in contributing to real-world software projects.**
 
 [GitHub](https://github.com/dilaytarhan) · [LinkedIn](https://www.linkedin.com/in/dilay-tarhan-a2a906257/) · [Email](mailto:dilay.tarhan@ue-germany.de)
 
